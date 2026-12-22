@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bijoux Riham | مجوهرات ريهام — Fès</title><style>:root{--primary:#2b1035;--accent:#d8b25c;--cream:#faf4ec;--ink:#1c2430;--muted:#6b7280}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:var(--cream);color:var(--ink)}
+.demo{background:#111;color:#ffd76a;text-align:center;padding:9px;font-size:14px;font-weight:700}
+header{position:sticky;top:0;z-index:10;background:var(--primary);color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800}.logo span{color:var(--accent)}
+nav a{color:#eee;text-decoration:none;margin:0 10px;font-size:15px}
+.lang{background:var(--accent);color:var(--primary);border:0;padding:8px 18px;border-radius:20px;font-weight:800;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary),#00000088),url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat var(--primary);color:#fff;text-align:center;padding:90px 6% 80px}
+.kicker{color:var(--accent);letter-spacing:3px;font-size:14px;margin-bottom:14px;font-weight:700}
+.hero h1{font-size:50px;line-height:1.25;margin-bottom:16px}
+.hero p{color:#f0f0f0;font-size:19px;max-width:680px;margin:0 auto 30px;line-height:1.9}
+.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 36px;border-radius:30px;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.stats{display:flex;justify-content:center;gap:50px;margin-top:55px;flex-wrap:wrap}
+.stats b{font-size:30px;color:var(--accent);display:block}.stats span{color:#e8e8e8;font-size:14px}
+section{padding:70px 6%;max-width:1200px;margin:auto}
+h2{text-align:center;font-size:36px;margin-bottom:10px}h2 span{color:var(--accent)}
+.sub{text-align:center;color:var(--muted);margin-bottom:42px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.thumb{height:240px;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:20px}.card h3{font-size:20px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:14px}
+.price{color:var(--accent);font-weight:800;font-size:18px}
+.order{float:inline-end;background:var(--primary);color:#fff;padding:8px 18px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:700}
+.why{background:var(--primary);color:#fff;max-width:none}.why .grid{max-width:1100px;margin:auto}
+.feat{text-align:center;padding:26px}.feat .ic{font-size:42px;margin-bottom:12px}
+.feat h3{margin-bottom:8px}.feat p{color:#ddd;line-height:1.8}
+.contact{text-align:center}.contact p{font-size:18px;line-height:2;color:var(--muted);margin-bottom:24px}
+footer{background:#111;color:#bbb;text-align:center;padding:26px;font-size:14px}
+.float{position:fixed;bottom:22px;inset-inline-end:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:20}
+@media(max-width:640px){.hero h1{font-size:36px}nav{display:none}}</style></head>
+<body>
+<div class="demo" data-ar="⚠️ نموذج تجريبي — الأثمنة والصور للتوضيح فقط" data-fr="⚠️ Démo — prix et photos à titre d’illustration">⚠️ نموذج تجريبي — الأثمنة والصور للتوضيح فقط</div>
+<header><div class="logo">Bijoux <span>Riham</span></div>
+<nav><a href="#products" data-ar="المنتجات" data-fr="Produits">المنتجات</a><a href="#why" data-ar="علاش حنا؟" data-fr="Pourquoi nous">علاش حنا؟</a><a href="#contact" data-ar="تواصل" data-fr="Contact">تواصل</a></nav>
+<button class="lang" onclick="toggleLang()">Français</button></header>
+<div class="hero"><div class="kicker" data-ar="مجوهرات ذهب وفضة — فاس" data-fr="Bijoux or & argent — Fès">مجوهرات ذهب وفضة — فاس</div>
+<h1 data-ar="مجوهرات ريهام" data-fr="Bijoux Riham">مجوهرات ريهام</h1>
+<p data-ar="مجوهرات ذهب وفضة بأذواق راقية، والطلب عبر واتساب" data-fr="Bijoux en or et argent au goût raffiné, commande par WhatsApp">مجوهرات ذهب وفضة بأذواق راقية، والطلب عبر واتساب</p>
+<a class="btn" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%AF%D9%8A%D8%A7%D9%84%D9%83%D9%85" target="_blank" rel="noopener" data-ar="💬 اطلب عبر واتساب" data-fr="💬 Commander sur WhatsApp">💬 اطلب عبر واتساب</a>
+<div class="stats"><div><b>~130K</b><span data-ar="متابع" data-fr="abonnés">متابع</span></div>
+<div><b>100%</b><span data-ar="جودة مضمونة" data-fr="qualité garantie">جودة مضمونة</span></div>
+<div><b data-ar="فاس" data-fr="Fès">فاس</b><span data-ar="المدينة" data-fr="ville">المدينة</span></div></div></div>
+<section id="products"><h2 data-ar="منتجاتنا وخدماتنا" data-fr="Nos produits & services">منتجاتنا وخدماتنا</h2>
+<p class="sub" data-ar="اختار اللي عجبك واطلب مباشرة عبر واتساب" data-fr="Choisissez et commandez directement par WhatsApp">اختار اللي عجبك واطلب مباشرة عبر واتساب</p>
+<div class="grid"><article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=900&auto=format&fit=crop" alt="Bague en or" loading="lazy"></div><div class="body">
+<h3 data-ar="خاتم ذهب" data-fr="Bague en or">خاتم ذهب</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">3,800 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AE%D8%A7%D8%AA%D9%85%20%D8%B0%D9%87%D8%A8%20%283800%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=900&auto=format&fit=crop" alt="Bracelet en argent" loading="lazy"></div><div class="body">
+<h3 data-ar="أسورة فضة" data-fr="Bracelet en argent">أسورة فضة</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">850 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A3%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%B6%D8%A9%20%28850%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?q=80&w=900&auto=format&fit=crop" alt="Collier en or" loading="lazy"></div><div class="body">
+<h3 data-ar="قلادة ذهبية" data-fr="Collier en or">قلادة ذهبية</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">6,500 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%82%D9%84%D8%A7%D8%AF%D8%A9%20%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%286500%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=900&auto=format&fit=crop" alt="Boucles en argent" loading="lazy"></div><div class="body">
+<h3 data-ar="أقراط فضة" data-fr="Boucles en argent">أقراط فضة</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">620 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A3%D9%82%D8%B1%D8%A7%D8%B7%20%D9%81%D8%B6%D8%A9%20%28620%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=900&auto=format&fit=crop" alt="Chaîne en or" loading="lazy"></div><div class="body">
+<h3 data-ar="سلسلة ذهب" data-fr="Chaîne en or">سلسلة ذهب</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">5,400 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%B0%D9%87%D8%A8%20%285400%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+<article class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=900&auto=format&fit=crop" alt="Parure de bijoux" loading="lazy"></div><div class="body">
+<h3 data-ar="طقم مجوهرات" data-fr="Parure de bijoux">طقم مجوهرات</h3>
+<p data-ar="جودة مضمونة، والطلب ساهل عبر واتساب." data-fr="Qualité garantie, commande facile par WhatsApp.">جودة مضمونة، والطلب ساهل عبر واتساب.</p>
+<span class="price">12,900 <span data-ar="درهم" data-fr="MAD">درهم</span></span>
+<a class="order" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA%20%2812900%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener" data-ar="اطلب واتساب" data-fr="Commander">اطلب واتساب</a>
+</div></article>
+</div></section>
+<section class="why" id="why"><h2 data-ar="علاش تختارنا؟" data-fr="Pourquoi nous choisir ?">علاش تختارنا؟</h2><div class="grid">
+<div class="feat"><div class="ic">⭐</div><h3 data-ar="جودة عالية" data-fr="Haute qualité">جودة عالية</h3><p data-ar="منتجات مختارة بعناية وخدمة تليق بكم." data-fr="Produits sélectionnés avec soin et service à la hauteur.">منتجات مختارة بعناية وخدمة تليق بكم.</p></div>
+<div class="feat"><div class="ic">🚚</div><h3 data-ar="توصيل سريع" data-fr="Livraison rapide">توصيل سريع</h3><p data-ar="توصيل داخل المدينة ولجميع مدن المغرب." data-fr="Livraison en ville et partout au Maroc.">توصيل داخل المدينة ولجميع مدن المغرب.</p></div>
+<div class="feat"><div class="ic">💬</div><h3 data-ar="طلب ساهل" data-fr="Commande facile">طلب ساهل</h3><p data-ar="اطلب عبر واتساب وجاوبك في أقرب وقت." data-fr="Commandez par WhatsApp, réponse rapide.">اطلب عبر واتساب وجاوبك في أقرب وقت.</p></div>
+</div></section>
+<section class="contact" id="contact"><h2 data-ar="تواصل معنا" data-fr="Contactez-nous">تواصل معنا</h2>
+<p><span data-ar="المدينة" data-fr="Ville">المدينة</span>: <span data-ar="فاس" data-fr="Fès">فاس</span><br>WhatsApp: 0661722479</p>
+<a class="btn" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener" data-ar="💬 راسلنا في واتساب" data-fr="💬 Écrivez-nous sur WhatsApp">💬 راسلنا في واتساب</a></section>
+<footer>© Bijoux Riham — <span data-ar="نموذج تجريبي من إعداد إسماعيل" data-fr="Démo préparée par Ismail">نموذج تجريبي من إعداد إسماعيل</span></footer>
+<a class="float" href="https://wa.me/212661722479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<script>let lang='ar';
+function toggleLang(){lang=lang==='ar'?'fr':'ar';
+document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang]);
+document.querySelector('.lang').textContent=lang==='ar'?'Français':'العربية';}</script></body></html>
